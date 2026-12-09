@@ -1,0 +1,10 @@
+{
+  "title": "Voxa",
+  "description": "开源的 typeless 服务",
+  "navigation": {
+    "项目介绍": "#overview",
+    "文档": "#documentation",
+    "支持": "#support"
+  },
+  "badges": []
+}
